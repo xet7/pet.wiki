@@ -6,10 +6,11 @@ https://github.com/xet7/fullmoon_petclinic/commit/7477d5a331b253f02894dc4a016e91
 
 Showing hidden files like `.gitignore`, `.lua` etc
 
-https://studio.zerobrane.com
-
 ```
 nano ~/.zbstudio/user.lua
 
 showhiddenfiles=true
 ```
+https://studio.zerobrane.com
+
+https://notebook.kulchenko.com/redbean/redbean-debugging-with-zerobrane-studio
